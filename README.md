@@ -1,3 +1,10 @@
+## Migration notice
+
+This repository has moved to Codeberg.
+
+<https://codeberg.org/KBNLresearch/Hackalod>
+
+
 # Hackalod
 This is the github repo created for KB team for the Hackalod 2020/2021 (https://hackalod.com/) 
 
